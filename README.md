@@ -98,6 +98,13 @@ Your calibration curve and settings are stored in
 `~/.config/lux-curve/config.json` (human-readable JSON). Delete the file to start
 over, or use **Reset** in Settings.
 
+## Support
+
+LuxCurve is free and open source. If you find it useful, you can support its
+development with an optional payment on
+[Gumroad](https://nontawat24.gumroad.com/l/luxcurve). The app's menu also
+includes a **Support LuxCurve…** link.
+
 ## License
 
 MIT — see [`LICENSE`](LICENSE).

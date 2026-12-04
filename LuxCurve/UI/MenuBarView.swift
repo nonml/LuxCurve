@@ -12,6 +12,7 @@ struct MenuBarView: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var daemon: DaemonManager
     @Environment(\.openWindow) private var openWindow
+    @Environment(\.openURL) private var openURL
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -69,6 +70,13 @@ struct MenuBarView: View {
             .simultaneousGesture(TapGesture().onEnded {
                 NSApp.activate(ignoringOtherApps: true)
             })
+
+            Button {
+                openURL(URL(string: "https://nontawat24.gumroad.com/l/luxcurve")!)
+            } label: {
+                Label("Support LuxCurve…", systemImage: "heart")
+            }
+            .help("LuxCurve is free. An optional payment supports its development.")
 
             HStack {
                 Text(calibrationSummary)
